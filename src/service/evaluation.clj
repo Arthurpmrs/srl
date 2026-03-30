@@ -2,7 +2,7 @@
 
 (defn compute-feedback
   [events study-plan]
-  ;; lógica abstrata
+  ;; lógica para computar os feedbacks com base nos eventos ...
   {:study-plan-id (:id study-plan)
    :total-sessions (count (filter #(= (:type %) :study_session_completed) events))
    :consistency-score 0.8
