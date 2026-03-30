@@ -1,3 +1,5 @@
+;; src/service/auth.clj
+
 (ns service.auth
   (:require [domain.student :as student]
             [domain.event :as event]))

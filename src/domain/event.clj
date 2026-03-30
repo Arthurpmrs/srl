@@ -1,3 +1,5 @@
+;; src/domain/event.clj
+
 (ns domain.event)
 
 (defn create-event
