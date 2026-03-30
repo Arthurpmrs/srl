@@ -2,17 +2,15 @@
   (:require [domain.student :as student]
             [domain.event :as event]))
 
-;; --- Helpers (abstraídos) ---
+;; --- Helpers ---
 
 (defn hash-password [password]
-  ;; abstração (ex: bcrypt depois)
   (str "hashed-" password))
 
 (defn check-password [raw hashed]
   (= (hash-password raw) hashed))
 
 (defn generate-token [student-id]
-  ;; abstração (ex: JWT depois)
   (str "token-" student-id "-" (System/currentTimeMillis)))
 
 ;; --- Use cases ---
